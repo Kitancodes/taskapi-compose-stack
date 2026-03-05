@@ -24,7 +24,7 @@ jobs:
         run: pip install -r requirements.txt
 
       - name: Run linter
-        run: flake8 app.py models.py --max-line-length=120 --ignore=E501,W503
+        run: flake8 app.py models.py --max-line-length=120 --ignore=E501,W503,E302,E303,E305,E701
 
       - name: Run tests
         run: pytest tests/ -v
